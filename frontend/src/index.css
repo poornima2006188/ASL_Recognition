@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  html,
+  body {
+    @apply h-full overflow-hidden font-sans;
+    background-color: #0D1B2A;
+    /* Fallback */
+    color: #E0E1DD;
+  }
+
+  #root {
+    @apply h-full w-full flex flex-col;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-secondary/90 backdrop-blur-md border border-accent/30 shadow-xl;
+  }
+
+  .btn-primary {
+    @apply bg-accent hover:bg-light text-white font-bold py-2 px-4 rounded-lg transition-all duration-200 transform hover:scale-105 active:scale-95;
+  }
+
+  .btn-danger {
+    @apply bg-red-500/80 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg transition-all duration-200;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-accent/50 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-accent;
+}

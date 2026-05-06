@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+mediapipe
+scikit-learn
+numpy
+opencv-python
+pillow
